@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://cartires.online/sitemap.xml

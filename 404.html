@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stránka sa nenašla | Cartires</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/cartires_web/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Nunito:wght@400;700&display=swap">
 <style>
@@ -21,11 +21,11 @@
 <div class="card">
   <h1>Túto stránku sme nenašli</h1>
   <p>Odkaz je asi starý alebo s preklepom. Servis je ale stále tu, radi vám pomôžeme.</p>
-  <a class="btn" href="/cartires_web/" data-base="">Na úvodnú stránku</a><a class="btn amber" href="/cartires_web/#rezervacia" data-base="#rezervacia">Rezervovať termín</a>
+  <a class="btn" href="/" data-base="">Na úvodnú stránku</a><a class="btn amber" href="/#rezervacia" data-base="#rezervacia">Rezervovať termín</a>
 </div>
 <script>
-/* funguje pod akýmkoľvek názvom repozitára: prvá časť cesty je názov projektu na GitHub Pages */
-(function(){ var seg = location.pathname.split('/')[1]; var base = seg ? '/' + seg + '/' : '/';
+/* na vlastnej doméne (cartires.online) je web v koreni; na adrese *.github.io je prvá časť cesty názov repozitára */
+(function(){ var seg = location.pathname.split('/')[1]; var base = seg && /\.github\.io$/.test(location.hostname) ? '/' + seg + '/' : '/';
   document.querySelectorAll('[data-base]').forEach(function(a){ a.setAttribute('href', base + a.getAttribute('data-base')); }); })();
 </script>
 </body>
